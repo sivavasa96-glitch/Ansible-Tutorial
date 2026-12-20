@@ -16,3 +16,4 @@ There are two main types:
 Type	Description
 Static Inventory	Server details are manually added to a file.
 Dynamic Inventory	Server details are automatically retrieved from sources such as AWS EC2.
+
