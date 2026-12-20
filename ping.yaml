@@ -1,0 +1,5 @@
+-name: ping servers
+  hosts: webserver # which hosts your ansible wants connect
+  tasks: #list of tasks/modules/collections
+    - name: ping servers
+      ansible.builtin.ping:
