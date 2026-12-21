@@ -1,0 +1,6 @@
+- name: play01
+  hosts: webserver
+  tasks:
+    - name: play01 task01
+      ansible.builtin.debug:
+        msg: "play01 task01"
