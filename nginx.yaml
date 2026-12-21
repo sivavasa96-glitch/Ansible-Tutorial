@@ -1,0 +1,14 @@
+- name: nginx installation and run
+  hosts: webserver
+  become: true
+  tasks:
+    - name: install nginx
+      ansible.builtin.yum:
+        name: nginx
+        state: present
+
+    - name: start nginx service
+      ansible.builtin.service:
+        name: nginx
+        state: started
+        enabled: true

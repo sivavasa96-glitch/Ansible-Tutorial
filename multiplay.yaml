@@ -10,4 +10,4 @@
   tasks:
     - name: play02 task01
       ansible.builtin.debug:
-        msg: " this isplay02 and  task01"
+        msg: " this is play02 and  task01"
