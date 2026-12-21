@@ -1,0 +1,10 @@
+-name: variables
+  hosts: webserver
+  vars:  #playlevel variable
+    course: "Ansible"
+    training: "DevOps"
+    duration: "3 months"
+  tasks:
+    - name: print variable the information
+      ansible.builtin.debug:
+        msg: "this is a variable {{ my_variable }}"
