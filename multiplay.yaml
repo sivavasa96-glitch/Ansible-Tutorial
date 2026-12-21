@@ -4,3 +4,10 @@
     - name: play01 task01
       ansible.builtin.debug:
         msg: "play01 task01"
+
+- name: play02
+  hosts: webserver
+  tasks:
+    - name: play02 task01
+      ansible.builtin.debug:
+        msg: " this isplay02 and  task01"
